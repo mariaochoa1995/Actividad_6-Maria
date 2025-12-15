@@ -1,0 +1,336 @@
+<!-- Estudiante:
+     Maria Mercedes Ochoa Madroñero
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arngrenet - Productos Innovadores</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo-group">
+        <img src="arngrenet_files/Cutout_2.gif" alt="Logo ARNGREN" class="logo-img">
+        <span class="logo">ARNGREN</span>
+      </div>
+      <nav>
+        <div class="hamburger" tabindex="0" aria-label="Abrir menú" onclick="toggleMenu()" onkeypress="if(event.key==='Enter'){toggleMenu();}">
+          <span></span><span></span><span></span>
+        </div>
+        <ul id="main-menu">
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-collage">
+        <img src="arngrenet_files/EL-Porsche.speed_959_2-166x125.jpg" alt="Porsche eléctrico">
+        <img src="arngrenet_files/elsykkel-FATBIKE-LITE-BILDE-23061_Fatbike_Sammenleggbar_750w_48v_1-124x88.jpg" alt="Fatbike eléctrica">
+        <img src="arngrenet_files/Atv-Blue002.gif" alt="ATV eléctrico">
+        <img src="arngrenet_files/mercedes-1-183x177.jpg" alt="Mercedes eléctrico">
+        <img src="arngrenet_files/RC-30.goods-201307251948570-81x100.jpg" alt="RC Drone">
+      </div>
+      <div class="hero-text">
+        <h1>Innovación y movilidad para todos</h1>
+        <p>Descubre la mejor selección de vehículos eléctricos, gadgets y tecnología para tu día a día.</p>
+        <a href="#productos" class="cta">Ver productos</a>
+      </div>
+    </section>
+
+    <section class="product-section" id="productos">
+      <h2>Productos Destacados</h2>
+      <div class="sliders-multi">
+        <!-- Slider 1 -->
+        <div class="slider-container">
+          <button class="slider-btn prev" aria-label="Anterior">&#10094;</button>
+          <div class="slider" id="product-slider-1">
+            <div class="slide active">
+              <img src="arngrenet_files/EL-Porsche.speed_959_2-166x125.jpg" alt="Porsche eléctrico">
+              <div class="info">
+                <h3>Porsche Eléctrico</h3>
+                <p>Deportivo eléctrico de alta gama. 250 km/h, 0-100 en 4.9s.</p>
+                <div class="price">399.890 NOK</div>
+                <a href="http://www.arngren.net/porsche.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="arngrenet_files/elsykkel-FATBIKE-LITE-BILDE-23061_Fatbike_Sammenleggbar_750w_48v_1-124x88.jpg" alt="Fatbike eléctrica">
+              <div class="info">
+                <h3>Fatbike Eléctrica</h3>
+                <p>Batería de litio, potente motor, diseño plegable.</p>
+                <div class="price">14.998 NOK</div>
+                <a href="https://arngren.net/elsykkel-3hjul-1.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="arngrenet_files/Atv-Blue002.gif" alt="ATV eléctrico">
+              <div class="info">
+                <h3>ATV Eléctrico</h3>
+                <p>ATV para niños y adultos, 60V/2100watt.</p>
+                <div class="price">4.998 NOK</div>
+                <a href="http://www.arngren.net/elektrisk-atv.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="arngrenet_files/mercedes-1-183x177.jpg" alt="Mercedes eléctrico">
+              <div class="info">
+                <h3>Mercedes Eléctrico</h3>
+                <p>El-bil para niños, lujo y seguridad.</p>
+                <div class="price">Consultar</div>
+                <a href="http://www.arngren.net/mercedes.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="arngrenet_files/RC-30.goods-201307251948570-81x100.jpg" alt="RC Drone">
+              <div class="info">
+                <h3>RC Drone</h3>
+                <p>Drone con cámara HD, control remoto.</p>
+                <div class="price">Consultar</div>
+                <a href="http://www.arngren.net/drone-qr350.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <button class="slider-btn next" aria-label="Siguiente">&#10095;</button>
+          <div class="slider-indicators" id="slider-indicators-1"></div>
+        </div>
+        <!-- Slider 2 -->
+        <div class="slider-container">
+          <button class="slider-btn prev" aria-label="Anterior">&#10094;</button>
+          <div class="slider" id="product-slider-2">
+            <div class="slide active">
+              <img src="arngrenet_files/ALF.productThumb474_30112004U20Glaze20car20kit-78x93.jpg" alt="Kit Coche Glaze">
+              <div class="info">
+                <h3>Kit Glaze para Coche</h3>
+                <p>Kit de limpieza y protección para autos.</p>
+                <div class="price">599 NOK</div>
+                <a href="http://www.arngren.net/alf.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="arngrenet_files/Atv-Blue002.gif" alt="ATV Blue">
+              <div class="info">
+                <h3>ATV Blue</h3>
+                <p>ATV eléctrico para niños y adultos.</p>
+                <div class="price">Consultar</div>
+                <a href="http://www.arngren.net/elektrisk-atv.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="arngrenet_files/EL-Porsche.speed_959_2-166x125.jpg" alt="Porsche eléctrico">
+              <div class="info">
+                <h3>Porsche Eléctrico</h3>
+                <p>Deportivo eléctrico de alta gama.</p>
+                <div class="price">399.890 NOK</div>
+                <a href="http://www.arngren.net/porsche.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="arngrenet_files/robot.74071A-62x60.jpg" alt="Robot 74071A">
+              <div class="info">
+                <h3>Robot 74071A</h3>
+                <p>Robot de juguete, ideal para niños.</p>
+                <div class="price">Consultar</div>
+                <a href="http://www.arngren.net/robotene.html?1227653237209" target="_blank">Ver más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="arngrenet_files/ALF.productThumb474_30112004U20Glaze20car20kit-78x93.jpg" alt="Kit Coche Glaze">
+              <div class="info">
+                <h3>Kit Glaze para Coche</h3>
+                <p>Kit de limpieza y protección para autos.</p>
+                <div class="price">599 NOK</div>
+                <a href="http://www.arngren.net/alf.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <button class="slider-btn next" aria-label="Siguiente">&#10095;</button>
+          <div class="slider-indicators" id="slider-indicators-2"></div>
+        </div>
+        <!-- Slider 3 -->
+        <div class="slider-container">
+          <button class="slider-btn prev" aria-label="Anterior">&#10094;</button>
+          <div class="slider" id="product-slider-3">
+            <div class="slide active">
+              <img src="arngrenet_files/mercedes-1-183x177.jpg" alt="Mercedes eléctrico">
+              <div class="info">
+                <h3>Mercedes Eléctrico</h3>
+                <p>El-bil para niños, lujo y seguridad.</p>
+                <div class="price">Consultar</div>
+                <a href="http://www.arngren.net/mercedes.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="arngrenet_files/RC-30.goods-201307251948570-81x100.jpg" alt="RC Drone">
+              <div class="info">
+                <h3>RC Drone</h3>
+                <p>Drone con cámara HD, control remoto.</p>
+                <div class="price">Consultar</div>
+                <a href="http://www.arngren.net/drone-qr350.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="arngrenet_files/ALF.productThumb474_30112004U20Glaze20car20kit-78x93.jpg" alt="Kit Coche Glaze">
+              <div class="info">
+                <h3>Kit Glaze para Coche</h3>
+                <p>Kit de limpieza y protección para autos.</p>
+                <div class="price">599 NOK</div>
+                <a href="http://www.arngren.net/alf.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="arngrenet_files/robot.74071A-62x60.jpg" alt="Robot 74071A">
+              <div class="info">
+                <h3>Robot 74071A</h3>
+                <p>Robot de juguete, ideal para niños.</p>
+                <div class="price">Consultar</div>
+                <a href="http://www.arngren.net/robotene.html?1227653237209" target="_blank">Ver más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="arngrenet_files/EL-Porsche.speed_959_2-166x125.jpg" alt="Porsche eléctrico">
+              <div class="info">
+                <h3>Porsche Eléctrico</h3>
+                <p>Deportivo eléctrico de alta gama.</p>
+                <div class="price">399.890 NOK</div>
+                <a href="http://www.arngren.net/porsche.html" target="_blank">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <button class="slider-btn next" aria-label="Siguiente">&#10095;</button>
+          <div class="slider-indicators" id="slider-indicators-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonios">
+      <h2>Testimonios</h2>
+      <div class="testimonial-list">
+        <div class="testimonial">
+          <p>"Compré una fatbike eléctrica y ha cambiado mi forma de moverme por la ciudad. ¡Excelente calidad y servicio!"</p>
+          <div class="author">— Laura G.</div>
+        </div>
+        <div class="testimonial">
+          <p>"El coche eléctrico para niños es el regalo perfecto. Mi hijo está feliz y seguro."</p>
+          <div class="author">— Pedro M.</div>
+        </div>
+        <div class="testimonial">
+          <p>"La lámpara LED es súper potente, ideal para acampar y actividades nocturnas."</p>
+          <div class="author">— Sofía R.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h4>Contacto</h4>
+        <ul>
+          <li>Email: <a href="mailto:frithjof@arngren.net">frithjof@arngren.net</a></li>
+          <li>Tel: 47-22149166</li>
+          <li>Oslo, Norway</li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Redes Sociales</h4>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Aviso legal</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 ARNGREN. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('main-menu');
+      menu.classList.toggle('active');
+    }
+    // Cierra el menú al hacer click fuera en móvil
+    document.addEventListener('click', function(e) {
+      const menu = document.getElementById('main-menu');
+      const hamburger = document.querySelector('.hamburger');
+      if (window.innerWidth <= 768 && menu.classList.contains('active')) {
+        if (!menu.contains(e.target) && !hamburger.contains(e.target)) {
+          menu.classList.remove('active');
+        }
+      }
+    });
+
+    // Multi-slider de productos
+    function setupSlider(sliderId, indicatorsId) {
+      const slider = document.getElementById(sliderId);
+      const slides = slider.querySelectorAll('.slide');
+      const prevBtn = slider.parentElement.querySelector('.slider-btn.prev');
+      const nextBtn = slider.parentElement.querySelector('.slider-btn.next');
+      const indicators = document.getElementById(indicatorsId);
+      let currentSlide = 0;
+      let slideInterval;
+
+      function showSlide(index) {
+        slides.forEach((slide, i) => {
+          slide.classList.toggle('active', i === index);
+        });
+        indicators.querySelectorAll('span').forEach((dot, i) => {
+          dot.classList.toggle('active', i === index);
+        });
+        currentSlide = index;
+      }
+      function nextSlide() {
+        let next = (currentSlide + 1) % slides.length;
+        showSlide(next);
+      }
+      function prevSlide() {
+        let prev = (currentSlide - 1 + slides.length) % slides.length;
+        showSlide(prev);
+      }
+      function startSlider() {
+        slideInterval = setInterval(nextSlide, 3500);
+      }
+      function stopSlider() {
+        clearInterval(slideInterval);
+      }
+      // Crear indicadores
+      indicators.innerHTML = '';
+      for (let i = 0; i < slides.length; i++) {
+        let dot = document.createElement('span');
+        dot.addEventListener('click', () => {
+          showSlide(i);
+          stopSlider();
+          startSlider();
+        });
+        indicators.appendChild(dot);
+      }
+      showSlide(0);
+      if (nextBtn && prevBtn) {
+        nextBtn.addEventListener('click', () => { nextSlide(); stopSlider(); startSlider(); });
+        prevBtn.addEventListener('click', () => { prevSlide(); stopSlider(); startSlider(); });
+      }
+      startSlider();
+    }
+    setupSlider('product-slider-1', 'slider-indicators-1');
+    setupSlider('product-slider-2', 'slider-indicators-2');
+    setupSlider('product-slider-3', 'slider-indicators-3');
+  </script>
+</body>
+</html>
